@@ -10,9 +10,9 @@ This portfolio brings together my assignments and reflections from the TIS cours
 
 | No. | Assignment | Date | Link |
 |-----|------------|------|------|
-| 1 | Industry Talk | [date] | [View](1-industry-talk/) |
+| 1 | Industry Talk | 28 October 2026 | [View](1-industry-talk/) |
 | 2 | Industry Visit | [date] | [View](2-industry-visit/) |
-| 3 | PC Assemble (Lab) | 11 November 2025 | [View](3-pc-assemble/) |
+| 3 | PC Assemble (Lab) | 11 November 2026 | [View](3-pc-assemble/) |
 | 4 | Design Thinking (Low Fidelity Prototype) | [date] | [View](4-design-thinking/) |
 | 5 | [Assignment 5] | [date] | [View](5-folder-name/) |
 | 6 | [Assignment 6] | [date] | [View](6-folder-name/) |
